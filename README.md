@@ -1,6 +1,6 @@
 # Hey there 👋, I'm David Murray #<br>
-### I am a 3rd year Computer Science Student in Adelaide, South Australia at Flinders University ###
-### I tutor first year Programming && Networking and Cybersecurity at Flinders University <br><br>
+### I am soon to finish a Bachelor of Computer Science at Flinders University ###
+### I am currently doing a placement at Nukon doing a wide variety of cool tech stuff, primarily software development<br><br>
 
 ### 😄 Connect with me on <a href="https://www.linkedin.com/in/daviddavemurray/">Linkedin</a><br><br><br> ###
 
