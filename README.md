@@ -1,4 +1,4 @@
-# Hey there 👋, I'm David #<br>
+# Hey there 👋, I'm David <br>
 ### Bsc Comp Sci Graduate ###
 ### Currently employed as a software developer, work on a bunch of cool IT/OT integrations<br><br>
 
