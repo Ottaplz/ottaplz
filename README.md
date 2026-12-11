@@ -9,5 +9,3 @@
 - 🌱 I’m currently getting stuck into devops and cloud engineering and IaC*<br><br>
 - 👯 I’m looking to collaborate on **Interesting projects solving issues of any size (preferably that help or bring joy to people)**<br><br>
 - 👯 I’m looking to participate in **Cool events like Hackathons and Gamejams**<br><br>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ottaplz&langs_count_private=true&theme=radical&card_width=445)<br><br>
